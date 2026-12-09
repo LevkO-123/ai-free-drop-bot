@@ -171,6 +171,14 @@
       "project": "VAULTIX",
       "message_id": 31,
       "post_url": "https://t.me/AIFREEDROP/31"
+    },
+    {
+      "id": "vaultix-buyer-13",
+      "date": "2026-12-09",
+      "time": "2026-12-09T00:43:57+00:00",
+      "project": "VAULTIX",
+      "message_id": 32,
+      "post_url": "https://t.me/AIFREEDROP/32"
     }
   ],
   "tips": [
@@ -247,6 +255,10 @@
     },
     {
       "date": "2026-12-08",
+      "subscribers": 2
+    },
+    {
+      "date": "2026-12-09",
       "subscribers": 2
     }
   ],
@@ -328,6 +340,10 @@
     },
     {
       "time": "2026-12-08T03:33:16+00:00",
+      "members": 2
+    },
+    {
+      "time": "2026-12-09T00:43:58+00:00",
       "members": 2
     }
   ],
